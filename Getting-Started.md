@@ -1,4 +1,4 @@
-SPUtility.js uses [Grunt](http://gruntjs.com/) to run tests, check code syntax, and compress files for use on production.
+SPUtility.js uses [Grunt](http://gruntjs.com/) to run tests, check code syntax, and compress/minify/uglify files for use in production.
 
 [Install node.js and npm](https://docs.npmjs.com/getting-started/installing-node).
 
