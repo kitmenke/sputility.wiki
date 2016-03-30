@@ -4,6 +4,8 @@ Development should generally follow these steps:
 1. Modify `src/sputility.js`
 1. Validate unit tests all succeed
 
+Note: Please do not modify or commit files in the `dist/` folder.
+
 All of the unit tests are in the `test/` folder. There are few ways to run them:
 
 * From the command line using `grunt qunit`
